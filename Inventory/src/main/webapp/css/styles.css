@@ -1,0 +1,66 @@
+@charset "UTF-8";
+/*===============*/
+/*     LOGIN     */
+/*===============*/
+
+
+body {
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    font-family: Arial, sans-serif;
+}
+
+.main-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 40px); /* Ajusta la altura para dejar espacio al footer */
+}
+
+.login-card {
+    width: 400px;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.login-card h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-weight: bold;
+    color: #2a5298;
+}
+
+.form-control {
+    border-radius: 10px;
+}
+
+.btn-login {
+    background-color: #0000ff;
+    color: #fff;
+    border-radius: 10px;
+}
+
+.btn-login:hover {
+    background-color: #1e3c72;
+}
+
+/* footer siempre al final */
+footer {
+    margin-top: auto;
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    background: #212529;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+  
+        
+        
+        
+        
+        
