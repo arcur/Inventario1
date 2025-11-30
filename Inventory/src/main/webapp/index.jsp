@@ -14,7 +14,7 @@
 	href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
 	rel="stylesheet">
 <!-- Añade iconos -->
-<link href="css/menu.css" rel="stylesheet">
+<link href="css/menu.css" rel="stylesheet" >
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <!-- Ayuda al manejo de graficos y dashboard en la pagina principal -->
 </head>
